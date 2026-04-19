@@ -10,6 +10,13 @@ This project is an AI-powered system that answers questions about:
 - Supports PDF (Budget Data)
 - Provides structured answers for election queries
 
+## 🔑 Environment Setup
+
+This project requires an OpenAI API key to run.
+
+1. Create a `.env` file in the root folder
+2. Add your API key
+
 ## How to Run
 
 1. Install dependencies:
